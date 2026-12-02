@@ -1,0 +1,9 @@
+Building Slinky (Windows x64)
+
+Needs: LLVM (clang-cl, clang, lld-link, llvm-lib, llvm-rc, llvm-mt, llvm-dlltool on PATH), CMake 3.20+, Ninja.
+
+  cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=cmake/toolchain-windows-clang-cl.cmake
+  cmake --build build
+
+Use Release: the default build type gives a different (debug-config) DLL.
+Output: build/slinky.dll. The injector source is in injector/ (see README.md).
